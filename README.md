@@ -1,2 +1,2 @@
-# Genotox_predictor
+# Genotox_Predictor
 ## Group Krishna & Rishav
